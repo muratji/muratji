@@ -1,4 +1,10 @@
+# 👨‍💻 [Murat Isidore] - Senior Fullstack Developer
 ## Hi there 👋
+
+## 🎯 Expertises Principales
+**Backend (65%)**: Architecture distribuée • Microservices • APIs performantes • Bases de données  
+**Frontend (35%)**: Applications React/TypeScript • Performance web • UX/UI techniques  
+**DevOps**: Containerisation • CI/CD • Monitoring • Cloud (AWS/GCP/Azure)
 
 <!--
 **muratji/muratji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
